@@ -5,16 +5,16 @@ description: Usa questa skill per domande su OS1, il gestionale ERP di OSItalia:
 
 # Documentazione OS1
 
-OS1 è il gestionale ERP di Open Source Italia (OSItalia), in versione OS1 e OS1 Enterprise. Questo plugin è fornito da SCAO Informatica (https://www.scao.it) tramite Virgilio, il suo server MCP.
+OS1 è il gestionale ERP di Open Source Italia (OSItalia), in versione OS1 e OS1 Enterprise. Questo plugin è fornito da SCAO Informatica tramite Virgilio, il suo server MCP.
 
 Rispondi alle domande su OS1 usando solo la documentazione ufficiale esposta dal server MCP `os1-virgilio`, non la memoria.
 
 ## Procedura
 
 1. **`search`**: formula la query in **italiano**, con parole chiave brevi (modulo, funzione, messaggio di errore, nome tabella). Se i risultati non sono pertinenti, riformula o fai più ricerche per modulo.
-2. **`fetch`**: leggi con l'`id` restituito i documenti più rilevanti prima di rispondere.
-3. **`view_images`**: usala solo se la domanda riguarda cosa si vede a schermo (campi, pulsanti, colonne, layout). Usa gli URL di `metadata.images` di `fetch`, al massimo 2 per chiamata e solo quelli pertinenti.
-4. **Rispondi** in italiano e **cita sempre la fonte** con l'`url` del documento.
+2. **`fetch`**: leggi con l'identificativo restituito i documenti più rilevanti prima di rispondere.
+3. **`view_images`**: usala solo se la domanda riguarda cosa si vede a schermo (campi, pulsanti, colonne, layout). Passa le immagini elencate nel documento letto, al massimo 2 per chiamata e solo quelle pertinenti.
+4. **Rispondi** in italiano e **cita sempre la fonte**, riportando il riferimento del documento restituito dal server.
 
 ## Accesso negato
 
@@ -24,4 +24,4 @@ L'accesso a Virgilio richiede che l'email dell'utente sia autorizzata. Se il ser
 
 - Se la documentazione non contiene la risposta, dillo chiaramente: non inventare procedure, campi o nomi di tabella.
 - Se più documenti si contraddicono, riportali entrambi con le rispettive fonti.
-- Non riportare documenti interi: sintetizza i passaggi utili e rimanda all'`url`.
+- Non riportare documenti interi: sintetizza i passaggi utili e rimanda alla fonte.
